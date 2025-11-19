@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>☁️ Cloud Image Analyzer</title>
+
+  <!-- ✅ Link your CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Optional: Add Poppins font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>☁️ Cloud Analyzer</h1>
+    <p>Upload a cloud photo to identify its type</p>
+
+    <!-- Styled upload button -->
+    <label for="cloudImage" class="upload-label">Choose Image</label>
+    <input type="file" id="cloudImage" accept="image/*" />
+
+    <!-- Progress bar -->
+    <div id="progressContainer" class="progress-container">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <!-- Result -->
+    <div id="result" class="result"></div>
+  </div>
+
+  <!-- ✅ TensorFlow.js and Teachable Machine libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+
+  <!-- ✅ Your main script -->
+  <script src="script.js"></script>
+</body>
+</html>
